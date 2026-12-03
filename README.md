@@ -91,15 +91,15 @@ The expression refers to creating a comfortable atmosphere and establishing rapp
 
 The revised translation better reflects the intended meaning and is more appropriate for professional Chinese business communication.
 
-## 4. Mandarin Voice & Transcription Evaluation
+## **4. Mandarin Voice & Transcription Evaluation**
 
-### Audio Information
+### **Audio Information**
 
-- **Language:** Mandarin Chinese
+- **Language:** Mandarin Chinese and English
 - **Speaker:** Native Mandarin speaker
-- **Purpose:** Demonstrate speech quality evaluation, transcription review and linguistic assessment.
+- **Purpose:** Demonstrate bilingual speaking, speech quality, pronunciation and linguistic assessment.
 
-### Recording Script
+### **Recording Script**
 
 "今天天气不错，我们下午三点开会讨论项目进展。希望大家提前准备相关资料，并分享目前的工作成果。"
 
@@ -107,11 +107,13 @@ The revised translation better reflects the intended meaning and is more appropr
 
 "The weather is nice today. We will have a meeting at 3 pm this afternoon to discuss project progress. I hope everyone prepares the relevant materials in advance and shares their current work results."
 
-### Speaking Demonstration
+### **Speaking Demonstration**
 
-[Insert Mandarin Chinese & English Speaking Demonstration video link here]
-https://youtu.be/ors21ZzFBeA
+[![Watch Mandarin Chinese–English Speaking Demonstration](https://img.youtube.com/vi/ors21ZzFBeA/hqdefault.jpg)](https://youtu.be/ors21ZzFBeA)
 
+- 🎥 [Watch Video on YouTube](https://youtu.be/ors21ZzFBeA)
+- 📁 [Visit Dedicated Video Portfolio & Demonstration](video_demo/)
+- 
 ## 5. Transcription Quality Review Example
 
 **Audio Sentence:**
